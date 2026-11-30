@@ -37,7 +37,7 @@ export default function Footer() {
             {/* Credits */}
             <div className="md:text-right">
               <p className="text-white/40 text-xs">
-                <a href="https://portfolio-kim-liart.vercel.app" target="_blank" rel="noopener noreferrer" className="text-white/60 hover:text-white/80 transition-colors">
+                <a href="https://wkhach.dev" target="_blank" rel="noopener noreferrer" className="text-white/60 hover:text-white/80 transition-colors">
                   Kim
                 </a>
                 {' '}• UHA 4.0
