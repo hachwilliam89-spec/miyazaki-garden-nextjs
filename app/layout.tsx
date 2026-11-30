@@ -52,7 +52,7 @@ export const metadata: Metadata = {
         'Chihiro',
         'Mononoké',
     ],
-    authors: [{ name: 'Kim', url: 'https://portfolio-kim-liart.vercel.app' }],
+    authors: [{ name: 'Kim', url: 'https://wkhach.dev' }],
     creator: 'Kim — UHA 4.0',
     openGraph: {
         type: 'website',
